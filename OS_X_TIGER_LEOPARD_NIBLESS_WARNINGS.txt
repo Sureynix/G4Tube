@@ -1,0 +1,9 @@
+WARNING: ENSURE 
+
+
+1. NSApp & NSAutoreleasePool: Call [NSApplication sharedApplication] inside a manual NSAutoreleasePool before [NSApp run].
+2. Application Menu: Call [NSApp performSelector:@selector(setAppleMenu:) withObject:appMenu] so AppKit recognizes your bold app menu.
+3. Window Menu: Call [NSApp setWindowsMenu:windowMenu] so AppKit auto-populates open windows.
+4. Services Menu: Call [NSApp setServicesMenu:servicesMenu] so system services populate.
+5. Open Recent Menu: Set the menu's internal name via [recentMenu performSelector:@selector(_setMenuName:) withObject:@"NSRecentDocumentsMenu".
+6. Activation Policy (Foreground App): Ensure your app has a proper .app bundle structure with an Info.plist (or call TransformProcessType from Carbon's Processes.h if running as a bare command-line executable) so it gets a Dock icon and menu bar focus.
