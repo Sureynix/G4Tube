@@ -24,3 +24,6 @@ While high-level InnerTube API integration and media playback are actively in de
 
 ## Building
 The toolchain flags, DWARF patcher, and `.app` bundle assembly steps are configured in `CMakeLists.txt`. Compilation requires `MacOSX10.4u.sdk` at `~/MacOSX10.4u.sdk` and the PowerPC `cctools` + GCC 14 Docker image (currently configured for CLion; full CLI build instructions and the modified `Dockerfile` will be published soon).
+
+## License
+This software is licensed under Apache-2.0; please reference `LICENSE`  for more information.
